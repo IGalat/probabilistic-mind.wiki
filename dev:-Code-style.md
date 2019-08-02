@@ -1,5 +1,3 @@
-# Code style
-
 This page describes what code style rules are used in this repo.
 
 fluff/practice folder is excerpt from these rules.
