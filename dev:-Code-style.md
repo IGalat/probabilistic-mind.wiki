@@ -11,6 +11,9 @@ We use WebStorm starndard style config as rulebook for formatting and style.
 ### Before commit
 Make sure to Reformat code and Optimize imports before commit. It can be done automatically via checkboxes in WebStorm on commit page.
 
+### Style checkers
+TODO list of style checkers that we use
+
 ### Warnings
 Try to minimize IDE warnings before commit. This will allow to actual attention to the remaining ones as opposed to ignoring them as usual.
 
