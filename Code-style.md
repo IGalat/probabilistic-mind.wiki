@@ -15,7 +15,7 @@ Make sure to Reformat code and Optimize imports before commit. It can be done au
 TODO list of style checkers that we use
 
 ### Warnings
-Try to minimize IDE warnings before commit. This will allow to actual attention to the remaining ones as opposed to ignoring them as usual.
+Try to minimize IDE warnings before commit. This will allow to actually pay attention to the remaining ones.
 
 ### Copyright
 No copyright is required for the files as the whole repository is under MIT license.
