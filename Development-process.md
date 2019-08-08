@@ -3,7 +3,8 @@ Before any work, whether it reqires coding on not, first create an issue. It wil
 When you know you'll work on it sometime soon, assign yourself and it'll move to To Do; when you start it, move it to In Progress; when done, to Test/Review; and whoever accepts it moves it to Done.
 
 ### Naming
-Git branches and commits should be named NUMBER_OF_ISSUE-some-text, e.g. branch: 27-initial-questions, commit: 27-added-intial-questions
+Git branches should be named NUMBER_OF_ISSUE-some-text, e.g. branch: "27-app-tutorial".
+Commit names should contain #NUMBER_OF_ISSUE with spaces between it and text: "started making #27 app tutorial".
 
 ### Content of the issue
 When making the issue, sometimes everything is obvious and nothing requires description, other than general situation. But sometimes you need to describe test steps, docs that should be updated or other additional work outside of coding. The docs/others can be done before closing the task.
@@ -24,7 +25,7 @@ or
 ```
 git checkout dev 
 git pull 
-git checkout 53-feature-branch
+git checkout 27-app-tutorial
 git merge dev
 ```
 or use IDE merge.
