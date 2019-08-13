@@ -10,8 +10,8 @@ Balanced means that no knowledge should [score maximum points](https://en.wikipe
 
 
 To achieve this:
-- Certain question types are prohibited
-- No opinion questions, only facts
+- Every question type used must have evenly distributed right answers. This must be guaranteed by form of question type, with any data and not by picking "right" data.
+- No opinion questions, only factual.
 
 # Types
 
