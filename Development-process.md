@@ -1,5 +1,5 @@
 ## Github
-Before any work, whether it reqires coding on not, first create an issue. It will be attached to [dev project](https://github.com/IGalat/probabilistic-mind/projects/1)
+Before any work, whether it reqires coding on not, first create an issue. It will be attached to [dev project](https://github.com/IGalat/probabilistic-mind/projects/1).
 When you know you'll work on it sometime soon, assign yourself and it'll move to To Do; when you start it, move it to In Progress; when done, to Test/Review; and whoever accepts it moves it to Done.
 
 ### Naming
