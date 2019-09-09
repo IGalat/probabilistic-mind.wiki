@@ -1,3 +1,5 @@
+This page is about in-game questions for the user, that make up the main flow.
+
 ### Questions have to be unbiased and balanced!
 
 Unbiased means no discrepancy between reality and answers. 
